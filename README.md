@@ -93,7 +93,7 @@ We experimented with **three different Deep Learning models**:
 
 ## 🏗️ System Architecture
 
-```mermaid
+```
 flowchart TD
     A[🎤 Upload Audio File] --> B[React Frontend]
     B --> C[Django REST API Backend]
